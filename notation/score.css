@@ -1,0 +1,21 @@
+[hidden] { display: none !important; }
+.output { scroll-margin-top: 12px; }
+.score-meta { display: flex; gap: 1.4rem; align-items: baseline; margin: .5rem 0 .8rem; font-weight: 650; }
+#result { width: 100%; min-width: 0; }
+.score-system { overflow-x: auto; padding: 8px 0; color: #172a23; break-inside: avoid; border-top: 1px solid #e1e7e3; }
+.score-system svg { display: block; fill: currentColor; }
+.digit { font-family: Georgia, "Times New Roman", serif; font-weight: 600; font-variant-numeric: lining-nums tabular-nums; }
+.accidental { font-family: "Times New Roman", serif; }
+.tie { fill: none; stroke: currentColor; stroke-width: 1.25; }
+.staff-label, .bar-number, .tuplet { font-family: system-ui, sans-serif; }
+.staff-label, .bar-number { fill: #4b645b; }
+@media (max-width: 600px) { .output { padding: 16px 10px; } }
+@media print {
+  @page { margin: 14mm; }
+  body, main, .output { background: white; padding: 0; margin: 0; color: black; }
+  header, main > :not(.output), .output .eyebrow, #print { display: none !important; }
+  .output { box-shadow: none; border: 0; }
+  .output h2 { font: 600 20pt Georgia,serif; }
+  .score-system { border: 0; overflow: visible; }
+  .score-system svg { max-width: 100%; height: auto; }
+}
